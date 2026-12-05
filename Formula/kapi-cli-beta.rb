@@ -1,7 +1,7 @@
 class KapiCliBeta < Formula
   desc "Format-aware content engine — parse, edit and check any format"
   homepage "https://github.com/neokapi/neokapi"
-  version "1.5.0-rc2"
+  version "1.5.0-rc3"
   license "Apache-2.0"
 
   depends_on "neokapi/tap/kapi-pdfium"
@@ -9,19 +9,19 @@ class KapiCliBeta < Formula
   on_macos do
     depends_on macos: :ventura
     on_arm do
-      url "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc2/kapi-cli_1.5.0-rc2_darwin_arm64.tar.gz"
-      sha256 "7970678546d2e86121f9eeb46953f4349494609ecb6a0b8d8723825f09d470db"
+      url "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc3/kapi-cli_1.5.0-rc3_darwin_arm64.tar.gz"
+      sha256 "f9faf0fb6d14c52c7655557cc6a72ed32096742ffca097f296503929bff03e17"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc2/kapi-cli_1.5.0-rc2_linux_arm64.tar.gz"
-      sha256 "0d52bef9dccc87f280d1a7159113c7af229eca6ec4661e1da19fa6325cc591b7"
+      url "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc3/kapi-cli_1.5.0-rc3_linux_arm64.tar.gz"
+      sha256 "c3d7ca5c82b767a5d2f6c845a8321330d0da8416280022679b6ce8697d7547b7"
     end
     on_intel do
-      url "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc2/kapi-cli_1.5.0-rc2_linux_amd64.tar.gz"
-      sha256 "2c0771e2d15a204b1cc5f3f4e15a11f37dae188272fdf3b661349f1ea1e92530"
+      url "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc3/kapi-cli_1.5.0-rc3_linux_amd64.tar.gz"
+      sha256 "aa3f0783c8ac7a5d549260a23ba9d3739456510a112bb5ccc4dc4443bf155210"
     end
   end
 
