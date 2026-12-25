@@ -1,10 +1,10 @@
 cask "kapi@beta" do
-  version "1.5.0-rc10"
-  sha256 "b74f5e244bf32e0a3fe342ab7cf39a3e8eac8975ce010a4fcb78ad55129d9503"
+  version "1.5.0-rc11"
+  sha256 "53dfcd08814d7835dd719fb91ea556ef4b422f8663fe23681d351fa47228be02"
 
   url "https://github.com/neokapi/neokapi/releases/download/v#{version}/kapi-#{version}-macOS-arm64.dmg"
   name "Kapi"
-  desc "Desktop workbench for a project's content context"
+  desc "Desktop app for kapi: neokapi on your machine"
   homepage "https://github.com/neokapi/neokapi"
 
   conflicts_with cask: "kapi"
