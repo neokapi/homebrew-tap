@@ -1,10 +1,10 @@
 cask "kapi" do
-  version "1.4.0"
-  sha256 "0a5d32f0d9cb2668f6d684dd2c2ed18217b3dfce8846a7fb2d47a7efe0e3d65c"
+  version "1.5.0"
+  sha256 "5916ddb218a6753ef28b41f162b89bc6b136b429fdfbc10aeebd6fb896eccf74"
 
   url "https://github.com/neokapi/neokapi/releases/download/v#{version}/kapi-#{version}-macOS-arm64.dmg"
   name "Kapi"
-  desc "Desktop workbench for a project's content context"
+  desc "Desktop app for kapi: neokapi on your machine"
   homepage "https://github.com/neokapi/neokapi"
 
   depends_on formula: "neokapi/tap/kapi-cli"
