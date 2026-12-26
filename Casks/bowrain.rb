@@ -1,10 +1,10 @@
 cask "bowrain" do
-  version "1.4.0"
-  sha256 "97ac07b993110b854e471cdab8d075cb8c5c869b63d27fcfb45e93c25394135f"
+  version "1.5.0"
+  sha256 "5cd02acdb467a323ec625f1da54dc17b9b91ee7e0a84eb2da81b5c747e16d326"
 
   url "https://github.com/neokapi/neokapi/releases/download/bowrain-v#{version}/bowrain-#{version}-macOS-arm64.dmg"
   name "Bowrain"
-  desc "Desktop client for a team's shared context graph, with offline editing"
+  desc "Your content, in context"
   homepage "https://github.com/neokapi/neokapi"
 
   depends_on formula: "neokapi/tap/bowrain-cli"
