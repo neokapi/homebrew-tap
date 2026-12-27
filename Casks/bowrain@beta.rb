@@ -1,6 +1,6 @@
 cask "bowrain@beta" do
-  version "1.5.1-rc1"
-  sha256 "d1b8ffe2412ca86e4c0a55fbfb2f2ec32804cacfac566a9665b5498429039c7e"
+  version "1.5.1"
+  sha256 "dd920c1694ae14d75afe595746db695bbfb180ae47c284ca0084910a70607000"
 
   url "https://github.com/neokapi/neokapi/releases/download/bowrain-v#{version}/bowrain-#{version}-macOS-arm64.dmg"
   name "Bowrain"
