@@ -1,7 +1,7 @@
 class BowrainCliBeta < Formula
   desc "Bowrain for kapi: your content, in context"
   homepage "https://github.com/neokapi/neokapi"
-  version "1.5.1-rc1"
+  version "1.5.1"
   license "Apache-2.0"
 
   depends_on "neokapi/tap/kapi-cli-beta"
@@ -9,19 +9,19 @@ class BowrainCliBeta < Formula
   on_macos do
     depends_on macos: :ventura
     on_arm do
-      url "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.1-rc1/kapi-bowrain_1.5.1-rc1_darwin_arm64.tar.gz"
-      sha256 "f51d0b10fd93d46e25953b81c71543d0ae2d5c5e1bf6ace9808aa1b9322c37e9"
+      url "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.1/kapi-bowrain_1.5.1_darwin_arm64.tar.gz"
+      sha256 "45e393069ca8dba19bee08f9104cdb16389bb4e46aef8a81ba5e0df2ded5293e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.1-rc1/kapi-bowrain_1.5.1-rc1_linux_arm64.tar.gz"
-      sha256 "779c1071c86062d1ca9d89cb78cf2186b7ce3ffa7116d1d39c6670072d8e5e77"
+      url "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.1/kapi-bowrain_1.5.1_linux_arm64.tar.gz"
+      sha256 "eaed545fd942f1a5d23c476f694790f0964a2b3a6ce1b0215d3748e7274192ee"
     end
     on_intel do
-      url "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.1-rc1/kapi-bowrain_1.5.1-rc1_linux_amd64.tar.gz"
-      sha256 "f1ab50ae86567377116a4fa863cdca7aaa1a2b3a7b5b7d92683ca10c9e2a383b"
+      url "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.1/kapi-bowrain_1.5.1_linux_amd64.tar.gz"
+      sha256 "fdb11dbe0ab1766240571845ed6a7640c7f99187ec56802d5d45d44886d0fc5c"
     end
   end
 
