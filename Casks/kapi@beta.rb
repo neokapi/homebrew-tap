@@ -1,6 +1,6 @@
 cask "kapi@beta" do
-  version "1.6.0-rc2"
-  sha256 "987b8846bbf6ed1cfe40c3dfa23ba1feb96367ea4fe130bab5565e70f7a1bfe9"
+  version "1.6.0"
+  sha256 "64384f9182c52593a614670c7dfcda54fcb48033d3f9c536fe8e40c0f1e50e9d"
 
   url "https://github.com/neokapi/neokapi/releases/download/v#{version}/kapi-#{version}-macOS-arm64.dmg"
   name "Kapi"
